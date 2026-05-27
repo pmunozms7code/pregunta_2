@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio - Wireframe Alta Fidelidad</title>
+    <style>
+        /* Estilos Base */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+        h1, h2, h3 { text-align: center; }
+        .placeholder-img {
+            background-color: #ddd;
+            border: 2px solid #aaa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-weight: bold;
+        }
+
+        /* Cabecera */
+        header {
+            background-color: #fff;
+            border-bottom: 2px solid #ddd;
+            padding: 20px 0;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo { font-size: 24px; font-weight: bold; }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero { text-align: center; background: #fff; padding: 40px 0; border-bottom: 2px solid #ddd; }
+        .hero .placeholder-img { height: 400px; margin-bottom: 20px; }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border: 2px solid #333;
+            background: #fff;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        /* Secciones Generales */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .grid-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+
+        /* Nosotros */
+        .nosotros { background: #fff; border-bottom: 2px solid #ddd; }
+        .trainer-card .placeholder-img { height: 100px; }
+        .trainer-card p { text-align: center; font-size: 12px; margin-top: 5px; }
+
+        /* Servicios & Planes */
+        .card {
+            border: 2px solid #333;
+            padding: 20px;
+            text-align: center;
+            background: #fff;
+        }
+        .card .placeholder-img { height: 150px; margin-bottom: 15px; }
+        .plan-price { font-size: 24px; font-weight: bold; margin: 15px 0; }
+        .plan-features { text-align: left; margin-bottom: 20px; }
+
+        /* Contacto */
+        .contacto-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+        footer a { color: #fff; margin: 0 10px; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">GIMNASIO</div>
+            <nav>
+                <a href="#nosotros">NOSOTROS</a>
+                <a href="#servicios">SERVICIOS</a>
+                <a href="#planes">PLANES</a>
+                <a href="#horarios">HORARIOS</a>
+                <a href="#contacto">CONTACTO</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="placeholder-img">IMAGEN PRINCIPAL DE INICIO</div>
+        <h2>BIENVENIDO A TU GIMNASIO DE CONFIANZA</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <a href="#planes" class="btn">ÚNETE HOY</a>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <div class="container grid-2">
+            <div>
+                <h3>¿QUIÉNES SOMOS?</h3>
+                <h4>Historia del gimnasio</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+                <h4>Misión y visión</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+            <div>
+                <h3>NUESTRO EQUIPO</h3>
+                <div class="grid-6">
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 1</p></div>
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 2</p></div>
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 3</p></div>
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 4</p></div>
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 5</p></div>
+                    <div class="trainer-card"><div class="placeholder-img">X</div><p>Entrenador 6</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="container">
+        <h3>NUESTROS SERVICIOS</h3>
+        <div class="grid-3">
+            <div class="card">
+                <div class="placeholder-img">X</div>
+                <h4>Entrenamiento Personalizado</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="card">
+                <div class="placeholder-img">X</div>
+                <h4>Clases Grupales</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="card">
+                <div class="placeholder-img">X</div>
+                <h4>Nutrición Deportiva</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="container">
+        <h3>PLANES DE MEMBRESÍA</h3>
+        <div class="grid-3">
+            <div class="card">
+                <h4>PLAN MENSUAL</h4>
+                <div class="plan-price">$XX/mes</div>
+                <ul class="plan-features">
+                    <li>Característica 1</li>
+                    <li>Característica 2</li>
+                    <li>Característica 3</li>
+                </ul>
+                <a href="#" class="btn">Suscribirse</a>
+            </div>
+            <div class="card">
+                <h4>PLAN TRIMESTRAL</h4>
+                <div class="plan-price">$XX/mes</div>
+                <ul class="plan-features">
+                    <li>Característica 1</li>
+                    <li>Característica 2</li>
+                    <li>Característica 3</li>
+                </ul>
+                <a href="#" class="btn">Suscribirse</a>
+            </div>
+            <div class="card">
+                <h4>PLAN ANUAL</h4>
+                <div class="plan-price">$XX/mes</div>
+                <ul class="plan-features">
+                    <li>Característica 1</li>
+                    <li>Característica 2</li>
+                    <li>Característica 3</li>
+                </ul>
+                <a href="#" class="btn">Suscribirse</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="container">
+        <h3>CONTÁCTANOS</h3>
+        <div class="contacto-grid">
+            <div class="placeholder-img" style="height: 250px;">MAPA DE UBICACIÓN</div>
+            <div>
+                <h4>Redes Sociales</h4>
+                <p>Facebook</p>
+                <p>Instagram</p>
+                <p>Twitter</p>
+            </div>
+            <div>
+                <h4>Formulario de Contacto</h4>
+                <form>
+                    <div class="form-group"><input type="text" placeholder="Nombre"></div>
+                    <div class="form-group"><input type="email" placeholder="Correo"></div>
+                    <div class="form-group"><textarea rows="4" placeholder="Mensaje"></textarea></div>
+                    <button type="button" class="btn">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            <a href="#nosotros">NOSOTROS</a> | 
+            <a href="#servicios">SERVICIOS</a> | 
+            <a href="#planes">PLANES Y MEMBRESÍA</a> | 
+            <a href="#horarios">HORARIOS</a> | 
+            <a href="#contacto">CONTACTO</a>
+        </p>
+        <p>© 2026 Copyright ipsum dolor sit amet.</p>
+    </footer>
+
+</body>
+</html>
